@@ -1,0 +1,7 @@
+{
+  "name": "Continuum",
+  "description": "A grounded, minimalist companion app for plant medicine and spiritual integration, following a phase-based reflective process.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
